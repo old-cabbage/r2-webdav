@@ -1,6 +1,6 @@
 compatibility_date = "2023-10-16"
 main = "src/index.ts"
-name = "r2-webdav"
+name = "r2-webdav-partner"
 keep_vars = true
 workers_dev = false
 
@@ -8,9 +8,9 @@ compatibility_flags = ["nodejs_compat"]
 
 # Bind an R2 Bucket. Use R2 to store arbitrarily large blobs of data, such as files.
 # Docs: https://developers.cloudflare.com/r2/api/workers/workers-api-usage/
-[[r2_buckets]]
-binding = "bucket" # <~ valid JavaScript variable name
-bucket_name = "zotero"
+# [[r2_buckets]]
+# binding = "bucket" # <~ valid JavaScript variable name
+# bucket_name = "zotero-partner"
 
 # Docs: https://developers.cloudflare.com/workers/observability/logs/workers-logs/#enable-workers-logs
 [observability]
